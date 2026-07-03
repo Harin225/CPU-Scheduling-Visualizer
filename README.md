@@ -1,4 +1,4 @@
-# CPU Scheduling Visualizer
+<img width="2038" height="516" alt="image" src="https://github.com/user-attachments/assets/e54556a4-636c-4aff-bd92-5c60b7559ab6" /># CPU Scheduling Visualizer
 
 This project provides C++ implementations and visualizations for a variety of CPU scheduling algorithms. The supported algorithms include First Come First Serve (FCFS), Round Robin (RR), Shortest Process Next (SPN), Shortest Remaining Time (SRT), Highest Response Ratio Next (HRRN), Feedback (FB), and Aging.
 
@@ -76,7 +76,7 @@ Aging is used to prevent starvation by gradually increasing the priority of wait
 
 Processes should be listed in order of arrival. If two processes arrive at the same time, the one with lower priority is listed first.
 
-> For detailed examples, see the [testcases](https://github.com/amberpurwar636/C-Scheduling-algo-Visualizer/tree/main/testcases) directory.
+> For detailed examples, see the [testcases](https://github.com/Harin225/CPU-Scheduling-Visualizer) directory.
 
 # How to run in your machine
 1) just navigate to your folder and compile g++ -c main.cpp       # Compiles to main.o
