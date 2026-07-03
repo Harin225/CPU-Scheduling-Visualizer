@@ -1,5 +1,4 @@
 
-<img width="2038" height="516" alt="image" src="https://github.com/user-attachments/assets/e54556a4-636c-4aff-bd92-5c60b7559ab6" /># CPU Scheduling Visualizer
 
 This project provides C++ implementations and visualizations for a variety of CPU scheduling algorithms. The supported algorithms include First Come First Serve (FCFS), Round Robin (RR), Shortest Process Next (SPN), Shortest Remaining Time (SRT), Highest Response Ratio Next (HRRN), Feedback (FB), and Aging.
 
